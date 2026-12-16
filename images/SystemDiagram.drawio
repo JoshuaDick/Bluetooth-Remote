@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TMR8kSBJ16cum4__owl3">
+    <mxGraphModel dx="879" dy="655" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wTXXcuTsiJz41m47lq8D-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="Embedded IR Device" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="Mobile Phone" vertex="1">
+          <mxGeometry height="60" width="120" x="435" y="466.89" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="Amplifier" vertex="1">
+          <mxGeometry height="60" width="120" x="380.94" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-6" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/fortinet-generic-technology/1/Wireless_Light.svg;labelPerimeter=1;rotation=225;" value="" vertex="1">
+          <mxGeometry height="60" width="46.8" x="400" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-9" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/fortinet-generic-technology/1/Wireless_Light.svg;labelPerimeter=1;rotation=45;" value="" vertex="1">
+          <mxGeometry height="60" width="46.8" x="289.9995021153617" y="299.9995021153617" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-10" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.bluetooth;pointerEvents=1;labelPerimeter=1;rotation=315;" value="" vertex="1">
+          <mxGeometry height="28.799999999999997" width="15" x="380.94" y="374.74" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-11" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=north;notch=0;rotation=315;" value="" vertex="1">
+          <mxGeometry height="110" width="30" x="350.94" y="334.14" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;rotation=45;" value="BLE Request" vertex="1">
+          <mxGeometry height="20" width="110" x="290" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-13" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=north;notch=0;rotation=45;" value="" vertex="1">
+          <mxGeometry height="130" width="30" x="328.01" y="142.93" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;rotation=315;" value="38kHz Infrared NEC Message" vertex="1">
+          <mxGeometry height="20" width="110" x="248.01194077712563" y="180.00194077712564" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-15" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="40" x="475" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;rotation=0;" value="User" vertex="1">
+          <mxGeometry height="20" width="110" x="440.00194077712564" y="680.0019407771256" as="geometry" />
+        </mxCell>
+        <mxCell id="wTXXcuTsiJz41m47lq8D-17" edge="1" parent="1" source="wTXXcuTsiJz41m47lq8D-15" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="wTXXcuTsiJz41m47lq8D-2" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="490" y="570" as="sourcePoint" />
+            <mxPoint x="590" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
