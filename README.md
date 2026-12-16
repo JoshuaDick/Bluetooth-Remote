@@ -6,8 +6,8 @@
 # Circuit Diagram
 ![](images/CircuitDiagram.png)
 
-Measured IR LED forward voltage drop: 1.1V
-Target Current: 10mA
+Measured IR LED forward voltage drop: 1.1V  
+Target Current: 10mA  
 
 $$R_1 = \frac{5V-1.1V}{0.01A}$$
 $$=> R_1 = 390 \Omega$$
