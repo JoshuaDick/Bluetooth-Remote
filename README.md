@@ -1,10 +1,10 @@
 # Project Overview
 This project allows me to control the settings of my amplifier via my phone. 
 # System Diagram
-![](images/SystemDiagram.png)
+![](Assets/SystemDiagram.png)
 
 # Circuit Diagram
-![](images/CircuitDiagram.png)
+![](Assets/CircuitDiagram.png)
 
 Measured IR LED forward voltage drop: 1.1V  
 Target Current: 10mA  
@@ -17,6 +17,7 @@ $$R_2 = \frac{3.3V - 0.7V}{0.001A}$$
 $$=> R_2 = 2600 \Omega$$
 
 # Actual Circuit
-![](images/Circuit.jpg)
+![](Assets/Circuit.jpg)
 
-
+# It Works!
+![](/assets/FunctioningRemote.mp4)
