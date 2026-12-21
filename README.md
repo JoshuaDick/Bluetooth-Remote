@@ -20,4 +20,4 @@ $$=> R_2 = 2600 \Omega$$
 ![](Assets/Circuit.jpg)
 
 # It Works!
-![](Assets/FunctioningRemote.mp4)
+![](https://youtube.com/shorts/SoqA4-Uq9V4)
