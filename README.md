@@ -20,4 +20,4 @@ $$=> R_2 = 2600 \Omega$$
 ![](Assets/Circuit.jpg)
 
 # It Works!
-![](/assets/FunctioningRemote.mp4)
+![](/Assets/FunctioningRemote.mp4)
