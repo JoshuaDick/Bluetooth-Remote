@@ -20,4 +20,4 @@ $$=> R_2 = 2600 \Omega$$
 ![](Assets/Circuit.jpg)
 
 # It Works!
-![](https://youtu.be/SoqA4-Uq9V4)
+![(https://img.youtube.com/vi/SoqA4-Uq9V4/0.jpg)](https://youtu.be/SoqA4-Uq9V4)
